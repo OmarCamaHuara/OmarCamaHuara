@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Portfólio Spider-Verse com IA",
+    "description": {
+      "pt": "Este próprio site: página única com visual graffiti + tech, chatbot multi-IA (Gemini, Llama, GPT) via Cloudflare Worker, conteúdo gerado por IA no build com GitHub Actions e integração automática com YouTube e GitHub.",
+      "en": "This very site: a one-page graffiti + tech experience with a multi-AI chatbot (Gemini, Llama, GPT) behind a Cloudflare Worker, AI-generated content at build time with GitHub Actions, plus automatic YouTube and GitHub integrations.",
+      "es": "Este mismo sitio: una página única con estética graffiti + tech, chatbot multi-IA (Gemini, Llama, GPT) detrás de un Cloudflare Worker, contenido generado por IA en el build con GitHub Actions e integraciones automáticas con YouTube y GitHub."
+    },
+    "tags": ["IA", "Cloudflare Workers", "Vite", "GitHub Actions"],
+    "repoUrl": "https://github.com/OmarCamaHuara/OmarCamaHuara",
+    "demoUrl": "https://omarcamahuara.github.io/OmarCamaHuara/",
+    "ai": true
+  },
+  {
+    "title": "Extensões NetSuite — SuiteScript 2.0",
+    "description": {
+      "pt": "Desenvolvimento de extensões e automações para NetSuite usando SuiteScript 2.0: integrações de ERP, customizações de fluxo e SuiteApps para operações reais de negócio.",
+      "en": "Extensions and automations for NetSuite using SuiteScript 2.0: ERP integrations, workflow customizations and SuiteApps powering real business operations.",
+      "es": "Extensiones y automatizaciones para NetSuite usando SuiteScript 2.0: integraciones de ERP, personalizaciones de flujo y SuiteApps para operaciones reales de negocio."
+    },
+    "tags": ["SuiteScript", "NetSuite", "ERP", "JavaScript"],
+    "repoUrl": "https://github.com/OmarCamaHuara",
+    "demoUrl": "",
+    "ai": false
+  }
+]

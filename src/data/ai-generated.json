@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-07-05T00:00:00Z",
+  "model": "fallback (escrito à mão — a Action semanal substitui este conteúdo)",
+  "headline": {
+    "pt": "Construindo pontes entre código e inteligência artificial",
+    "en": "Building bridges between code and artificial intelligence",
+    "es": "Construyendo puentes entre código e inteligencia artificial"
+  },
+  "summary": {
+    "pt": "Ultimamente venho explorando integrações multi-IA no meu portfólio: um chatbot com Gemini, Llama e GPT, automações com GitHub Actions e conteúdo que se atualiza sozinho — como este texto, que em breve será escrito por uma IA de verdade toda semana.",
+    "en": "Lately I've been exploring multi-AI integrations in my portfolio: a chatbot running Gemini, Llama and GPT, GitHub Actions automations and self-updating content — like this text, which will soon be written by a real AI every week.",
+    "es": "Últimamente estoy explorando integraciones multi-IA en mi portafolio: un chatbot con Gemini, Llama y GPT, automatizaciones con GitHub Actions y contenido que se actualiza solo — como este texto, que pronto será escrito por una IA de verdad cada semana."
+  },
+  "highlights": [
+    {
+      "pt": "Chatbot multi-modelo com Cloudflare Workers protegendo as chaves de API",
+      "en": "Multi-model chatbot with Cloudflare Workers protecting the API keys",
+      "es": "Chatbot multi-modelo con Cloudflare Workers protegiendo las claves de API"
+    },
+    {
+      "pt": "Pipeline semanal no GitHub Actions que gera esta seção com o Gemini",
+      "en": "Weekly GitHub Actions pipeline that generates this section with Gemini",
+      "es": "Pipeline semanal en GitHub Actions que genera esta sección con Gemini"
+    },
+    {
+      "pt": "Integrações automáticas: repositórios do GitHub e vídeos do YouTube",
+      "en": "Automatic integrations: GitHub repositories and YouTube videos",
+      "es": "Integraciones automáticas: repositorios de GitHub y videos de YouTube"
+    }
+  ]
+}

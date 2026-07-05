@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Skills",
+    "projects": "Proyectos",
+    "chat": "IA",
+    "videos": "Videos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "hello": "Hola, soy",
+    "role": "Desarrollador Full-stack & Entusiasta de la IA",
+    "tagline": "Código, graffiti e inteligencia artificial — bienvenido a mi universo.",
+    "scrollHint": "desplázate para explorar"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "funFactLabel": "Dato curioso"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Mi caja de aerosoles tecnológica",
+    "groups": {
+      "languages": "Lenguajes",
+      "frontend": "Front-end",
+      "backend": "Back-end",
+      "aiTools": "Inteligencia Artificial",
+      "devops": "DevOps & Cloud",
+      "databases": "Bases de datos"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Destacados y todo lo que está en mi GitHub",
+    "allRepos": "Todos los repositorios",
+    "loading": "Cargando…",
+    "end": "THE END?",
+    "repo": "Repositorio",
+    "demo": "Demo en vivo"
+  },
+  "chat": {
+    "title": "IA Playground",
+    "subtitle": "Conversa con mi IA — me conoce bien. Elige el modelo:",
+    "demoNotice": "Modo demo — respuestas simuladas. El chat real se activa cuando el Worker esté configurado.",
+    "placeholder": "Pregunta sobre mí, mis proyectos, mi stack…",
+    "send": "Enviar",
+    "greeting": "¡Hola! 🕷️ Soy la IA del portafolio de Omar. Pregúntame lo que quieras sobre él: proyectos, skills, experiencia…",
+    "unavailable": "no disponible por ahora",
+    "rateLimited": "¡Uy, demasiados mensajes muy rápido! Espera un minuto e inténtalo de nuevo. ⏳",
+    "error": "Ups, hubo un glitch de mi lado. 🕸️ ¿Intentas de nuevo?"
+  },
+  "insights": {
+    "title": "AI Insights",
+    "subtitle": "Esta sección la escribe una IA que sigue mi actividad en GitHub",
+    "generatedBy": "✨ Generado por {model} el {date}"
+  },
+  "youtube": {
+    "title": "Videos",
+    "subtitle": "Directo desde mi canal de YouTube",
+    "comingSoon": "🎬 Videos muy pronto — canal en configuración"
+  },
+  "contact": {
+    "title": "Contacto",
+    "cta": "¿Construimos algo juntos? ¡Escríbeme!"
+  },
+  "footer": {
+    "madeWith": "Hecho con"
+  }
+}
