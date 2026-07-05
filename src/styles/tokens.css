@@ -1,0 +1,29 @@
+:root {
+  /* Cores Spider-Verse / Miles Morales */
+  --bg: #0b0b14;
+  --bg-elevated: #14141f;
+  --ink: #f4f2ff;
+  --ink-dim: #a7a3c2;
+  --miles-red: #e1284c;
+  --electric: #00f0ff;
+  --neon-purple: #b026ff;
+  --glitch-pink: #ff2ecc;
+  --spray-yellow: #f5e663;
+  --grad-spider: linear-gradient(135deg, var(--miles-red), var(--neon-purple) 55%, var(--electric));
+
+  /* Tipografia */
+  --font-graffiti: 'Sedgwick Ave Display', cursive;
+  --font-display: 'Bangers', cursive;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+
+  /* Espaçamento e formas */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 2rem;
+  --space-4: 4rem;
+  --space-5: 8rem;
+  --radius: 12px;
+  --tilt: -2deg;
+  --shadow-pop: 6px 6px 0 rgba(0, 0, 0, 0.55);
+  --border-comic: 3px solid var(--ink);
+}

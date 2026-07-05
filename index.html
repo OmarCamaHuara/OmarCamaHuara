@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omar Camahuara — Full-stack Developer & AI</title>
+    <meta name="description" content="Portfólio de Omar Camahuara: desenvolvedor full-stack apaixonado por IA. Converse com minha IA, veja meus projetos, vídeos e mais." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <meta property="og:title" content="Omar Camahuara — Full-stack Developer & AI" />
+    <meta property="og:description" content="Portfólio interativo com chatbot multi-IA, projetos e vídeos. Visual Spider-Verse: graffiti + tecnologia." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://omarcamahuara.github.io/OmarCamaHuara/" />
+    <meta property="og:image" content="https://omarcamahuara.github.io/OmarCamaHuara/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Omar Camahuara",
+        "url": "https://omarcamahuara.github.io/OmarCamaHuara/",
+        "jobTitle": "Full-stack Developer",
+        "sameAs": [
+          "https://github.com/OmarCamaHuara",
+          "https://www.linkedin.com/in/omar-js/",
+          "https://www.instagram.com/domar.js/",
+          "https://t.me/Omar28js"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="#hero" class="nav-logo" aria-label="Voltar ao topo">OMAR</a>
+      <div class="nav-links">
+        <a href="#about" data-i18n="nav.about">Sobre</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#chat" data-i18n="nav.chat">IA</a>
+        <a href="#youtube" data-i18n="nav.videos">Vídeos</a>
+        <a href="#contact" data-i18n="nav.contact">Contato</a>
+      </div>
+      <div class="nav-langs" role="group" aria-label="Idioma">
+        <button class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </nav>
+
+    <main>
+      <section id="hero" class="hero">
+        <p class="hero-hello sticker" data-i18n="hero.hello">Oi, eu sou o</p>
+        <h1 class="hero-name glitch" data-text="OMAR CAMAHUARA">OMAR CAMAHUARA</h1>
+        <p class="hero-role" data-i18n="hero.role">Desenvolvedor Full-stack &amp; Entusiasta de IA</p>
+        <p class="hero-tagline" data-i18n="hero.tagline">Código, graffiti e inteligência artificial — bem-vindo ao meu universo.</p>
+        <span class="burst burst-1" aria-hidden="true">THWIP!</span>
+        <span class="burst burst-2" aria-hidden="true">HEY!</span>
+        <a href="#about" class="hero-scroll" aria-label="Rolar para a próxima seção">
+          <span data-i18n="hero.scrollHint">role para explorar</span>
+          <span class="hero-arrow" aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section id="about" class="about">
+        <h2 class="section-title" data-i18n="about.title">Sobre mim</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="about-bio" id="about-bio"></p>
+            <p class="about-funfact">
+              <span class="sticker" data-i18n="about.funFactLabel">Fun fact</span>
+              <span id="about-funfact"></span>
+            </p>
+          </div>
+          <div class="about-portrait reveal">
+            <div class="portrait-frame halftone">
+              <img src="https://github.com/OmarCamaHuara.png" alt="Foto de Omar Camahuara" width="320" height="320" loading="lazy" />
+            </div>
+            <span class="burst burst-3" aria-hidden="true">BAM!</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills">
+        <h2 class="section-title" data-i18n="skills.title">Skills</h2>
+        <p class="section-subtitle" data-i18n="skills.subtitle">Minha caixa de spray tecnológica</p>
+        <div id="skills-groups" class="skills-groups"></div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2 class="section-title" data-i18n="projects.title">Projetos</h2>
+        <p class="section-subtitle" data-i18n="projects.subtitle">Destaques e tudo que está no meu GitHub</p>
+        <div id="projects-highlights" class="projects-highlights"></div>
+        <h3 class="projects-all-title" data-i18n="projects.allRepos">Todos os repositórios</h3>
+        <div id="projects-grid" class="projects-grid"></div>
+        <div id="projects-status" class="projects-status" aria-live="polite"></div>
+      </section>
+
+      <section id="chat" class="chat">
+        <h2 class="section-title" data-i18n="chat.title">IA Playground</h2>
+        <p class="section-subtitle" data-i18n="chat.subtitle">Converse com minha IA — ela me conhece bem. Escolha o modelo:</p>
+        <div id="chat-app" class="chat-app"></div>
+        <span class="burst burst-4" aria-hidden="true">BEEP!</span>
+      </section>
+
+      <section id="ai-insights" class="ai-insights">
+        <h2 class="section-title" data-i18n="insights.title">AI Insights</h2>
+        <p class="section-subtitle" data-i18n="insights.subtitle">Esta seção é escrita por uma IA que acompanha minha atividade no GitHub</p>
+        <div id="insights-content" class="insights-content"></div>
+      </section>
+
+      <section id="youtube" class="youtube">
+        <h2 class="section-title" data-i18n="youtube.title">Vídeos</h2>
+        <p class="section-subtitle" data-i18n="youtube.subtitle">Direto do meu canal no YouTube</p>
+        <div id="youtube-grid" class="youtube-grid"></div>
+        <span class="burst burst-5" aria-hidden="true">ON AIR!</span>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2 class="section-title" data-i18n="contact.title">Contato</h2>
+        <p class="section-subtitle" data-i18n="contact.cta">Bora construir algo juntos? Me chama!</p>
+        <div id="contact-links" class="contact-links"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><span data-i18n="footer.madeWith">Feito com</span> 💜 + ⚡ — Omar Camahuara</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

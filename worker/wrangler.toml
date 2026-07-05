@@ -1,0 +1,13 @@
+name = "omar-portfolio-api"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://omarcamahuara.github.io"
+# ID do canal do YouTube (começa com "UC..."). Como obter: docs/05-youtube.md
+YOUTUBE_CHANNEL_ID = ""
+
+# Secrets (NUNCA colocar aqui — usar `wrangler secret put <NOME>`):
+#   GEMINI_API_KEY   → https://aistudio.google.com/apikey (grátis)
+#   GROQ_API_KEY     → https://console.groq.com/keys (grátis)
+#   OPENAI_API_KEY   → https://platform.openai.com/api-keys (paga, opcional)

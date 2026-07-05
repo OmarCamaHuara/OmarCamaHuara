@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "chat": "IA",
+    "videos": "Vídeos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "hello": "Oi, eu sou o",
+    "role": "Desenvolvedor Full-stack & Entusiasta de IA",
+    "tagline": "Código, graffiti e inteligência artificial — bem-vindo ao meu universo.",
+    "scrollHint": "role para explorar"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "funFactLabel": "Fun fact"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Minha caixa de spray tecnológica",
+    "groups": {
+      "languages": "Linguagens",
+      "frontend": "Front-end",
+      "backend": "Back-end",
+      "aiTools": "Inteligência Artificial",
+      "devops": "DevOps & Cloud",
+      "databases": "Bancos de dados"
+    }
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Destaques e tudo que está no meu GitHub",
+    "allRepos": "Todos os repositórios",
+    "loading": "Carregando…",
+    "end": "THE END?",
+    "repo": "Repositório",
+    "demo": "Demo ao vivo"
+  },
+  "chat": {
+    "title": "IA Playground",
+    "subtitle": "Converse com minha IA — ela me conhece bem. Escolha o modelo:",
+    "demoNotice": "Modo demo — respostas simuladas. O chat real ativa quando o Worker for configurado.",
+    "placeholder": "Pergunte sobre mim, meus projetos, minha stack…",
+    "send": "Enviar",
+    "greeting": "E aí! 🕷️ Eu sou a IA do portfólio do Omar. Pergunta qualquer coisa sobre ele: projetos, skills, experiência…",
+    "unavailable": "indisponível no momento",
+    "rateLimited": "Opa, muitas mensagens rápidas demais! Espera um minutinho e tenta de novo. ⏳",
+    "error": "Xiii, deu um glitch aqui do meu lado. 🕸️ Tenta de novo?"
+  },
+  "insights": {
+    "title": "AI Insights",
+    "subtitle": "Esta seção é escrita por uma IA que acompanha minha atividade no GitHub",
+    "generatedBy": "✨ Gerado por {model} em {date}"
+  },
+  "youtube": {
+    "title": "Vídeos",
+    "subtitle": "Direto do meu canal no YouTube",
+    "comingSoon": "🎬 Vídeos em breve — canal em configuração"
+  },
+  "contact": {
+    "title": "Contato",
+    "cta": "Bora construir algo juntos? Me chama!"
+  },
+  "footer": {
+    "madeWith": "Feito com"
+  }
+}

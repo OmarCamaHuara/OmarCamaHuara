@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b0b14"/>
+  <g stroke-linecap="round">
+    <!-- pernas estilizadas -->
+    <path d="M14 20 L26 30 M50 20 L38 30 M10 36 L26 36 M54 36 L38 36 M16 52 L27 41 M48 52 L37 41" stroke="#00f0ff" stroke-width="3.5" fill="none"/>
+    <!-- corpo -->
+    <ellipse cx="32" cy="36" rx="8" ry="11" fill="#e1284c"/>
+    <circle cx="32" cy="22" r="6" fill="#e1284c"/>
+    <!-- respingo spray -->
+    <circle cx="52" cy="12" r="3" fill="#f5e663"/>
+    <circle cx="12" cy="54" r="2.4" fill="#b026ff"/>
+    <circle cx="56" cy="50" r="2" fill="#ff2ecc"/>
+  </g>
+</svg>

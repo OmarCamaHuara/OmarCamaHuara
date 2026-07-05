@@ -1,0 +1,31 @@
+{
+  "name": "Omar Camahuara",
+  "handle": "OmarCamaHuara",
+  "role": "Full-stack Developer & AI Enthusiast",
+  "bio": {
+    "pt": "Sou apaixonado por programação — esse mundo é incrível! Todo mundo ajuda todo mundo, e isso faz sentido pra mim. Construo aplicações web de ponta a ponta com JavaScript, Vue e Node, e hoje mergulho fundo em integrações com inteligência artificial: chatbots, automações e apps potencializados por LLMs. Nunca pare de aprender. 💚",
+    "en": "I'm passionate about programming — this world is amazing! Everyone helps everyone, and that makes sense to me. I build end-to-end web applications with JavaScript, Vue and Node, and today I dive deep into AI integrations: chatbots, automations and LLM-powered apps. Never stop learning. 💚",
+    "es": "Me apasiona la programación — ¡este mundo es increíble! Todos ayudan a todos, y eso tiene sentido para mí. Construyo aplicaciones web de punta a punta con JavaScript, Vue y Node, y hoy me sumerjo a fondo en integraciones con inteligencia artificial: chatbots, automatizaciones y apps potenciadas por LLMs. Nunca dejes de aprender. 💚"
+  },
+  "funFact": {
+    "pt": "Existem duas formas de escrever programas sem erros; só a terceira funciona.",
+    "en": "There are two ways to write error-free programs; only the third one works.",
+    "es": "Hay dos formas de escribir programas sin errores; solo la tercera funciona."
+  },
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "Java", "C#", "PHP", "Python"],
+    "frontend": ["Vue", "Nuxt", "HTML/CSS", "Bootstrap", "Vuetify", "Materialize"],
+    "backend": ["Node", "Express", "Flask", "SuiteScript 2.0", "Socket.IO"],
+    "aiTools": ["Claude API", "OpenAI API", "Gemini API", "Prompt Engineering", "LLM Apps", "GitHub Actions + IA"],
+    "devops": ["AWS", "Docker", "Nginx", "Route53", "GitHub Actions", "Serverless"],
+    "databases": ["MongoDB", "MySQL", "SQLite", "Firebase"]
+  },
+  "social": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/omar-js/" },
+    { "label": "GitHub", "url": "https://github.com/OmarCamaHuara" },
+    { "label": "Instagram", "url": "https://www.instagram.com/domar.js/" },
+    { "label": "Telegram", "url": "https://t.me/Omar28js" },
+    { "label": "Facebook", "url": "https://www.facebook.com/omar.js.8" }
+  ],
+  "email": "omar.js2023@gmail.com"
+}
